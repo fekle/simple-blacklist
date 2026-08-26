@@ -1,3 +1,5 @@
+
+
 # simple-blacklist
 A simple tool to fetch and filter domain blacklists for use with tools like https://github.com/DNSCrypt/dnscrypt-proxy
 
@@ -15,6 +17,8 @@ Flags:
   -o, --output string        path to write final blacklist to
   -u, --url strings          comma-separated list of urls
 ```
+
+The final blacklist is sorted alphabetically.
 
 ## Examples
 ```shell script
